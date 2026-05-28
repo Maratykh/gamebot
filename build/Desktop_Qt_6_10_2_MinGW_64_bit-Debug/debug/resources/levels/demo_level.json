@@ -1,0 +1,21 @@
+{
+  "size": {"w": 20, "h": 20},
+  "player": {
+    "type": "player",
+    "pos": [10, 10, 0],
+    "dir": "d"
+  },
+  "floors": [
+    {
+      "level": 0,
+      "regions": [
+        {
+          "size": {"w": 20, "h": 20},
+          "pos": [0, 0],
+          "tile": {"type": "floor", "asset": "floor1"}
+        }
+      ]
+    }
+  ]
+}
+

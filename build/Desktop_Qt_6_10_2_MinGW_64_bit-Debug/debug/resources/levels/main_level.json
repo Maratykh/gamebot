@@ -1,0 +1,66 @@
+{
+  "size": {"w": 20, "h": 20},
+  "player": {
+    "type": "player",
+    "pos": [2, 2, 0],
+    "dir": "d"
+  },
+  "floors": [
+    {
+      "level": 0,
+      "regions": [
+        {
+          "size": {"w": 20, "h": 20},
+          "pos": [0, 0],
+          "tile": {"type": "floor", "asset": "floor1"},
+          "wall_u": "edge",
+          "wall_d": "edge",
+          "wall_l": "edge",
+          "wall_r": "edge"
+        },
+        {
+          "size": {"w": 5, "h": 5},
+          "pos": [13, 1],
+          "tile": {"type": "grass"},
+          "wall_u": "edge",
+          "wall_d": "edge",
+          "wall_l": "edge",
+          "wall_r": "edge"
+        },
+        {
+          "size": {"w": 6, "h": 6},
+          "pos": [1, 12],
+          "tile": {"type": "marble-black"},
+          "wall_u": "edge",
+          "wall_d": "edge",
+          "wall_l": "edge",
+          "wall_r": "edge"
+        }
+      ],
+      "walls": [
+        {"pos": [7, 1], "length": 5, "dir": "d", "wall": "edge"},
+        {"pos": [7, 6], "length": 8, "dir": "r", "wall": "edge"},
+        {"pos": [7, 1], "length": 6, "dir": "r", "wall": "edge"},
+        {"pos": [12, 1], "length": 5, "dir": "d", "wall": "edge"},
+        {"pos": [1, 8],  "length": 12, "dir": "r", "wall": "edge"},
+        {"pos": [1, 11], "length": 7,  "dir": "r", "wall": "edge"},
+        {"pos": [9, 8],  "length": 4,  "dir": "d", "wall": "edge"},
+        {"pos": [7, 3],  "length": 1,  "dir": "r", "wall": {"type": "door", "key": "red_key",   "color": "#cc2222"}},
+        {"pos": [9, 6],  "length": 1,  "dir": "r", "wall": {"type": "door", "key": "blue_key",  "color": "#2244cc"}},
+        {"pos": [1, 10], "length": 1,  "dir": "r", "wall": {"type": "door", "key": "green_key", "color": "#22aa22"}}
+      ],
+      "objects": [
+        {"type": "key",     "pos": [3, 3],   "dir": "d", "name": "red_key",   "color": "#cc2222"},
+        {"type": "key",     "pos": [10, 3],  "dir": "d", "name": "blue_key",  "color": "#2244cc"},
+        {"type": "key",     "pos": [5, 14],  "dir": "d", "name": "green_key", "color": "#22aa22"},
+        {"type": "hydrant", "pos": [3, 6],   "dir": "d"},
+        {"type": "fire",    "pos": [5, 4],   "dir": "d"},
+        {"type": "fire",    "pos": [15, 5],  "dir": "d"},
+        {"type": "fire",    "pos": [11, 10], "dir": "d"},
+        {"type": "victim",  "pos": [9, 2],   "dir": "d"},
+        {"type": "stair",   "pos": [17, 17], "dir": "u", "down": false},
+        {"type": "stair",   "pos": [1, 17],  "dir": "u", "down": true}
+      ]
+    }
+  ]
+}

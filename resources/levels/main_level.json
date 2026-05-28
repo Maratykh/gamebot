@@ -1,0 +1,62 @@
+{
+  "size": {"w": 20, "h": 20},
+  "player": {
+    "type": "player",
+    "pos": [2, 2, 0],
+    "dir": "r"
+  },
+  "floors": [
+    {
+      "level": 0,
+      "regions": [
+        {
+          "size": {"w": 20, "h": 20},
+          "pos": [0, 0],
+          "tile": {"type": "floor", "asset": "floor1"},
+          "wall_u": "edge",
+          "wall_d": "edge",
+          "wall_l": "edge",
+          "wall_r": "edge"
+        }
+      ],
+      "walls": [
+        {"pos": [3, 3], "length": 7, "dir": "r", "wall": "edge"},
+        {"pos": [3, 3], "length": 6, "dir": "d", "wall": "edge"},
+        {"pos": [10, 3], "length": 6, "dir": "d", "wall": "edge"},
+        {"pos": [3, 9], "length": 7, "dir": "r", "wall": "edge"},
+        {"pos": [10, 3], "length": 1, "dir": "d", "wall": {"type": "door", "key": "red_key", "color": "#cc2222"}},
+
+        {"pos": [12, 3], "length": 6, "dir": "r", "wall": "edge"},
+        {"pos": [12, 3], "length": 6, "dir": "d", "wall": "edge"},
+        {"pos": [18, 3], "length": 6, "dir": "d", "wall": "edge"},
+        {"pos": [12, 9], "length": 6, "dir": "r", "wall": "edge"},
+        {"pos": [12, 3], "length": 1, "dir": "d", "wall": {"type": "door", "key": "blue_key", "color": "#2244cc"}},
+
+        {"pos": [3, 11], "length": 15, "dir": "r", "wall": "edge"},
+        {"pos": [3, 11], "length": 6, "dir": "d", "wall": "edge"},
+        {"pos": [18, 11], "length": 6, "dir": "d", "wall": "edge"},
+        {"pos": [3, 17], "length": 15, "dir": "r", "wall": "edge"},
+        {"pos": [8, 11], "length": 1, "dir": "r", "wall": {"type": "door", "key": "green_key", "color": "#22aa22"}}
+      ],
+      "objects": [
+        {"type": "key",     "pos": [2, 7],   "dir": "d", "name": "red_key",   "color": "#cc2222"},
+        {"type": "key",     "pos": [4, 4],   "dir": "d", "name": "blue_key",  "color": "#2244cc"},
+        {"type": "key",     "pos": [13, 4],  "dir": "d", "name": "green_key", "color": "#22aa22"},
+
+        {"type": "hydrant", "pos": [5, 5],   "dir": "d"},
+        {"type": "hydrant", "pos": [14, 5],  "dir": "d"},
+        {"type": "hydrant", "pos": [5, 13],  "dir": "d"},
+
+        {"type": "fire",    "pos": [6, 6],   "dir": "d"},
+        {"type": "fire",    "pos": [15, 6],  "dir": "d"},
+        {"type": "fire",    "pos": [10, 14], "dir": "d"},
+
+        {"type": "victim",  "pos": [7, 7],   "dir": "d"},
+        {"type": "victim",  "pos": [16, 7],  "dir": "d"},
+        {"type": "victim",  "pos": [12, 15], "dir": "d"},
+
+        {"type": "stair",   "pos": [2, 3],   "dir": "u", "down": false}
+      ]
+    }
+  ]
+}

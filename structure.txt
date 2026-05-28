@@ -1,0 +1,47 @@
+Folder PATH listing
+Volume serial number is 6ED0-3271
+C:.
+├───.qtcreator
+├───build
+│   ├───Desktop_Qt_6_10_2_MinGW_64_bit-Debug
+│   │   ├───.qtc_clangd
+│   │   │   └───.cache
+│   │   │       └───clangd
+│   │   │           └───index
+│   │   ├───debug
+│   │   │   ├───generic
+│   │   │   ├───iconengines
+│   │   │   ├───imageformats
+│   │   │   ├───networkinformation
+│   │   │   ├───platforms
+│   │   │   ├───resources
+│   │   │   │   ├───levels
+│   │   │   │   ├───sprites
+│   │   │   │   │   ├───fire
+│   │   │   │   │   ├───robot-walk-d
+│   │   │   │   │   ├───robot-walk-l
+│   │   │   │   │   ├───robot-walk-r
+│   │   │   │   │   └───robot-walk-u
+│   │   │   │   └───tiles
+│   │   │   ├───styles
+│   │   │   ├───tls
+│   │   │   └───translations
+│   │   └───release
+│   └───Desktop_Qt_6_10_2_MinGW_64_bit-u0412u044bu043fu0443u0441u043a
+│       ├───.qtc_clangd
+│       │   └───.cache
+│       │       └───clangd
+│       │           └───index
+│       ├───debug
+│       └───release
+├───music
+├───resources
+│   ├───levels
+│   ├───sprites
+│   │   ├───fire
+│   │   ├───robot-walk-d
+│   │   ├───robot-walk-l
+│   │   ├───robot-walk-r
+│   │   └───robot-walk-u
+│   └───tiles
+└───utility

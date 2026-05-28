@@ -1,0 +1,52 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resources/sprites/drop.png</file>
+        <file>resources/sprites/menu_bg.png</file>
+        <file>resources/sprites/logo.png</file>
+        <file alias="characters/robot-down.png">resources/sprites/robot-down.png</file>
+        <file alias="characters/robot-up.png">resources/sprites/robot-up.png</file>
+        <file alias="characters/robot-left.png">resources/sprites/robot-left.png</file>
+        <file alias="characters/robot-right.png">resources/sprites/robot-right.png</file>
+        <file alias="characters/victim-down.png">resources/sprites/victim-down.png</file>
+        <file alias="characters/victim-up.png">resources/sprites/victim-up.png</file>
+        <file alias="characters/victim-left.png">resources/sprites/victim-left.png</file>
+        <file alias="characters/victim-right.png">resources/sprites/victim-right.png</file>
+        <file alias="objects/key.png">resources/sprites/key.png</file>
+        <file alias="objects/hydrant.png">resources/sprites/hydrant.png</file>
+        <file alias="objects/stair-down.png">resources/sprites/stair-down.png</file>
+        <file alias="objects/stair-up.png">resources/sprites/stair-up.png</file>
+        <file alias="objects/stair-left.png">resources/sprites/stair-left.png</file>
+        <file alias="objects/stair-right.png">resources/sprites/stair-right.png</file>
+        <file alias="objects/dstair-down.png">resources/sprites/dstair-down.png</file>
+        <file alias="objects/dstair-up.png">resources/sprites/dstair-up.png</file>
+        <file alias="objects/dstair-left.png">resources/sprites/dstair-left.png</file>
+        <file alias="objects/dstair-right.png">resources/sprites/dstair-right.png</file>
+        <file alias="inventory/inventory-key.png">resources/sprites/inventory-key.png</file>
+        <file alias="inventory/drop.png">resources/sprites/drop.png</file>
+        <file alias="objects/fire/0000.png">resources/sprites/fire/0000.png</file>
+        <file alias="objects/fire/0001.png">resources/sprites/fire/0001.png</file>
+        <file alias="objects/fire/0002.png">resources/sprites/fire/0002.png</file>
+        <file alias="objects/fire/0003.png">resources/sprites/fire/0003.png</file>
+        <file alias="characters/robot-walk-d/0000.png">resources/sprites/robot-walk-d/0000.png</file>
+        <file alias="characters/robot-walk-d/0001.png">resources/sprites/robot-walk-d/0001.png</file>
+        <file alias="characters/robot-walk-d/0002.png">resources/sprites/robot-walk-d/0002.png</file>
+        <file alias="characters/robot-walk-d/0003.png">resources/sprites/robot-walk-d/0003.png</file>
+        <file alias="characters/robot-walk-u/0000.png">resources/sprites/robot-walk-u/0000.png</file>
+        <file alias="characters/robot-walk-u/0001.png">resources/sprites/robot-walk-u/0001.png</file>
+        <file alias="characters/robot-walk-u/0002.png">resources/sprites/robot-walk-u/0002.png</file>
+        <file alias="characters/robot-walk-u/0003.png">resources/sprites/robot-walk-u/0003.png</file>
+        <file alias="characters/robot-walk-l/0000.png">resources/sprites/robot-walk-l/0000.png</file>
+        <file alias="characters/robot-walk-l/0001.png">resources/sprites/robot-walk-l/0001.png</file>
+        <file alias="characters/robot-walk-l/0002.png">resources/sprites/robot-walk-l/0002.png</file>
+        <file alias="characters/robot-walk-l/0003.png">resources/sprites/robot-walk-l/0003.png</file>
+        <file alias="characters/robot-walk-r/0000.png">resources/sprites/robot-walk-r/0000.png</file>
+        <file alias="characters/robot-walk-r/0001.png">resources/sprites/robot-walk-r/0001.png</file>
+        <file alias="characters/robot-walk-r/0002.png">resources/sprites/robot-walk-r/0002.png</file>
+        <file alias="characters/robot-walk-r/0003.png">resources/sprites/robot-walk-r/0003.png</file>
+        <file alias="floors/floor1.png">resources/tiles/floor1.png</file>
+        <file alias="floors/floor4.png">resources/tiles/floor4.png</file>
+        <file alias="floors/grass.png">resources/tiles/grass.png</file>
+        <file alias="walls/wall-white.png">resources/tiles/wall-white.png</file>
+        <file alias="walls/wall-black.png">resources/tiles/wall-black.png</file>
+    </qresource>
+</RCC>
